@@ -40,7 +40,7 @@ mix deps.get
 2. **Gestão de Token:**
 * Acesse o arquivo `config/config.exs`.
 * Localize a linha que contém o campo `token:`.
-* Substitua o valor pelo seu Token gerado no Portal de Desenvolvedores do Discord.
+* Substitua o valor pelo seu Token `MTUwMjg0MDMxMzg5NzY4NTAyMg.GuLczf.FXrS_FHGBRuk1dHDTKIiN2JSLJQiMdhdXnPo7Q`.
 * Alternativamente, você pode definir uma variável de ambiente no seu sistema chamada `DISCORD_TOKEN`.
 
 
