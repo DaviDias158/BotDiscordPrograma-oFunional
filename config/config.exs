@@ -4,7 +4,7 @@ import Config
 config :tesla, disable_deprecated_builder_warning: true
 
 # 2. Configura o Nostrum para o Bot funcionar
-# Substitua 'SEU_TOKEN_AQUI' pelo token do seu bot no portal do Discord
+# Substitua 'token' pelo token do seu bot no portal do Discord
 config :nostrum,
   token: System.get_env("DISCORD_TOKEN") || "token",
   gateway_intents: [
